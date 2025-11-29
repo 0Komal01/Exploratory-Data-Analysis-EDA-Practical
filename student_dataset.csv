@@ -1,0 +1,101 @@
+student_id,gender,age,study_hours,attendance,parental_education,marks
+1,Male,16,4.5,92,High School,65
+2,Female,16,2.3,87,High School,53
+3,Male,18,2.2,92,High School,52
+4,Male,16,1.8,64,High School,91
+5,Male,16,2.1,78,Postgraduate,66
+6,Female,18,3.8,63,Postgraduate,41
+7,Male,18,3.0,94,High School,84
+8,Male,15,1.3,76,Graduate,42
+9,Male,19,2.3,87,High School,52
+10,Female,19,2.2,89,Postgraduate,59
+11,Male,16,4.5,88,Postgraduate,46
+12,Male,19,4.6,65,Graduate,91
+13,Male,16,1.7,94,Postgraduate,42
+14,Male,15,6.0,100,High School,88
+15,Female,18,2.3,96,Graduate,48
+16,Male,18,5.9,83,High School,78
+17,Female,18,3.1,88,High School,41
+18,Female,19,1.2,90,Graduate,90
+19,Female,15,2.7,94,High School,48
+20,Male,19,4.2,92,Postgraduate,38
+21,Female,19,4.4,80,High School,100
+22,Male,15,3.7,91,Graduate,57
+23,Female,15,3.2,82,Graduate,81
+24,Female,15,3.8,92,Graduate,45
+25,Female,15,4.0,62,High School,98
+26,Female,18,1.4,77,Graduate,41
+27,Female,17,2.8,84,Graduate,54
+28,Female,17,2.2,90,High School,81
+29,Female,15,5.0,62,Postgraduate,82
+30,Female,17,3.4,99,High School,52
+31,Male,17,5.9,83,Graduate,45
+32,Male,15,3.0,91,Graduate,86
+33,Female,17,5.1,81,High School,68
+34,Female,19,5.0,82,Postgraduate,82
+35,Female,16,1.8,61,Graduate,71
+36,Male,16,3.5,86,Graduate,87
+37,Female,15,4.5,61,Graduate,68
+38,Male,18,5.3,85,High School,43
+39,Male,15,2.6,76,Graduate,34
+40,Male,18,2.1,99,Postgraduate,64
+41,Male,16,4.6,92,Graduate,47
+42,Male,15,5.0,68,Graduate,38
+43,Female,19,2.7,98,Postgraduate,87
+44,Female,17,1.5,88,Graduate,46
+45,Female,18,5.7,85,High School,36
+46,Female,17,3.0,94,High School,75
+47,Female,17,3.6,84,High School,42
+48,Male,15,5.2,83,Postgraduate,69
+49,Female,17,4.4,72,Graduate,71
+50,Female,19,4.7,66,High School,38
+51,Male,17,2.0,95,Postgraduate,79
+52,Female,15,3.7,79,Graduate,56
+53,Male,19,4.5,60,Postgraduate,95
+54,Female,16,2.1,67,High School,34
+55,Male,17,1.9,75,High School,58
+56,Female,15,5.9,73,High School,66
+57,Female,16,3.6,71,Postgraduate,67
+58,Male,16,2.3,82,Postgraduate,37
+59,Male,18,6.0,74,High School,94
+60,Male,19,5.8,87,Postgraduate,46
+61,Male,17,3.8,93,High School,100
+62,Male,15,5.4,61,High School,74
+63,Male,18,1.9,91,Graduate,33
+64,Male,19,2.4,82,Postgraduate,65
+65,Male,18,4.5,81,High School,99
+66,Female,19,5.2,84,High School,60
+67,Female,19,5.3,81,Postgraduate,48
+68,Male,17,3.0,81,Graduate,90
+69,Female,19,5.4,65,Graduate,83
+70,Female,18,5.3,74,High School,68
+71,Female,19,5.7,96,Postgraduate,48
+72,Female,17,4.9,92,Graduate,68
+73,Male,17,4.3,67,Postgraduate,96
+74,Female,18,3.9,64,Postgraduate,74
+75,Male,16,2.9,98,High School,42
+76,Female,16,5.7,63,Graduate,87
+77,Female,19,5.9,65,High School,49
+78,Female,15,2.4,91,Graduate,90
+79,Male,19,2.5,89,Graduate,68
+80,Female,18,3.4,94,Graduate,30
+81,Male,18,3.2,99,Graduate,32
+82,Female,18,6.0,75,Graduate,91
+83,Male,18,1.9,72,Postgraduate,92
+84,Female,18,1.1,89,High School,54
+85,Male,17,3.5,78,Postgraduate,85
+86,Male,16,1.9,76,Graduate,62
+87,Female,18,2.8,78,High School,67
+88,Male,15,4.7,87,Graduate,35
+89,Female,15,4.6,85,High School,87
+90,Female,15,2.5,96,Postgraduate,73
+91,Female,15,3.7,85,High School,74
+92,Female,17,3.5,82,High School,61
+93,Female,15,4.2,68,High School,74
+94,Female,18,2.3,71,High School,90
+95,Female,19,3.9,60,High School,76
+96,Female,15,5.9,60,Graduate,50
+97,Female,17,3.4,93,High School,65
+98,Female,17,5.5,91,High School,48
+99,Female,15,3.2,84,Postgraduate,49
+100,Male,19,2.8,99,High School,86
